@@ -1,0 +1,36 @@
+# INEGI. Censo 2020, ITER, San Luis Potosí: POBTOT y coordenadas del punto representativo de cada localidad.
+# https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip
+# id, nombre, tipo, longitud, latitud, prioridad de etiqueta, habitantes, clave geoestadística.
+slp	San Luis Potosí	Ciudad	-100.976958	22.151655	0	845941	240280001
+valles	Ciudad Valles	Ciudad	-99.018721	21.986537	0	136351	240130001
+matehuala	Matehuala	Ciudad	-100.644198	23.646359	0	86686	240200001
+rioverde	Rioverde	Ciudad	-99.992923	21.932378	0	58158	240240001
+cedral	Cedral	Localidad	-100.726606	23.819332	1	12807	240070001
+aguabuena	Agua Buena	Localidad	-99.394514	21.95802	2	3900	240360003
+rayon	Rayón	Localidad	-99.645315	21.843724	1	6240	240230001
+tamuin	Tamuín	Localidad	-98.775161	22.004147	1	16582	240400001
+ebano	Ébano	Localidad	-98.377803	22.212339	1	24454	240160001
+ahualulco	Ahualulco	Localidad	-101.166842	22.400099	2	5249	240010001
+moctezuma	Moctezuma	Localidad	-101.085559	22.749894	1	5240	240220001
+charcas	Charcas	Localidad	-101.113352	23.129818	1	14117	240150001
+reyes	Villa de Reyes	Localidad	-100.932486	21.803124	1	12017	240500001
+maiz	Ciudad del Maíz	Ciudad	-99.600574	22.399846	1	10943	240100001
+naranjo	El Naranjo	Localidad	-99.322509	22.522036	1	11061	240580001
+sanciro	San Ciro de Acosta	Localidad	-99.818685	21.650007	2	7361	240270001
+arriaga	Villa de Arriaga	Localidad	-101.38337	21.910136	1	6126	240460001
+tama	Tamazunchale	Ciudad	-98.791517	21.262738	1	24258	240370001
+xilitla	Xilitla	Localidad	-98.989573	21.385193	1	6644	240540001
+tierranueva	Tierra Nueva	Localidad	-100.573918	21.667456	2	4960	240430001
+tepetate	El Tepetate	Localidad	-101.239833	22.017714	2	1532	240460083
+soledad	Soledad de Graciano Sánchez	Ciudad	-100.937274	22.187881	1	310192	240350001
+fernandez	Ciudad Fernández	Ciudad	-100.011022	21.943512	1	36275	240110001
+cardenas	Cárdenas	Ciudad	-99.642505	22.000904	1	15341	240050001
+ranchonuevo	Rancho Nuevo	Localidad	-100.926325	22.218599	2	9641	240350026
+lapila	La Pila	Localidad	-100.866805	22.036108	2	7471	240280264
+venado	Venado	Localidad	-101.094629	22.931344	2	6385	240450001
+escalerillas	Escalerillas	Localidad	-101.075344	22.109956	2	5299	240280252
+matlapa	Matlapa	Localidad	-98.826803	21.337504	2	3723	240570001
+chapul	Chapulhuacanito	Localidad	-98.671576	21.208601	2	3212	240370033
+huichi	Huichihuayán	Localidad	-98.967503	21.483089	2	2157	240180004
+vanegas	Vanegas	Localidad	-100.950556	23.883889	2	2484	240440001
+villahidalgo	Villa Hidalgo	Localidad	-100.678864	22.448693	2	3087	240510001

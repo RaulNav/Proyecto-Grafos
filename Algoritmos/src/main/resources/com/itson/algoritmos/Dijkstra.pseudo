@@ -1,0 +1,23 @@
+DIJKSTRA(red, origen, destino)
+costos[origen] ← 0; previo ← {} // @traza ruta.inicio
+si origen ≠ destino:
+    cola ← cola de prioridad con (origen, 0)
+    mientras cola tenga candidatos:
+        (n, costo) ← extraer mínimo de cola // @traza dijkstra.extraer
+        si costo ≠ costos[n]: continuar
+        si n tiene predecesor: agregar previo[n] a confirmados // @traza dijkstra.fijar
+        si n = destino: salir del ciclo
+        para cada tramo t de n:
+            vecino ← el otro extremo de t
+            candidato ← costo + metros(t)
+            si candidato < costos.get(vecino, ∞):
+                costos[vecino] ← candidato // @traza dijkstra.mejorar
+                previo[vecino] ← t
+                insertar (vecino, candidato) en cola
+si destino no está en costos: devolver «sin ruta» // @traza ruta.inalcanzable
+n ← destino; ruta ← []
+mientras n ≠ origen:
+    t ← previo[n]
+    agregar t al inicio de ruta // @traza ruta.reconstruir
+    n ← el otro extremo de t
+devolver ruta y costos[destino] // @traza ruta.resultado

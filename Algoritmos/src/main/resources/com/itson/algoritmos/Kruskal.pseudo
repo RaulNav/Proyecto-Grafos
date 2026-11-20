@@ -1,0 +1,18 @@
+KRUSKAL(red, componente opcional)
+alcance ← toda la red o los nodos alcanzables desde la localidad elegida
+para cada n en alcance: padres[n] ← n
+ordenados ← tramos del alcance ordenados por peso // @traza kruskal.ordenar
+árbol ← []
+para cada t en ordenados:
+    a ← representante del origen de t; b ← representante del destino de t
+    si a = b: descartar t por ciclo // @traza kruskal.ciclo
+    en otro caso:
+        padres[a] ← b // @traza kruskal.unir
+        agregar t al árbol
+devolver el bosque y la suma de sus pesos // @traza arbol.total
+
+REPRESENTANTE(n)
+mientras n ≠ padres[n]:
+    padres[n] ← padres[padres[n]] // @traza kruskal.acortar
+    n ← padres[n]
+devolver n

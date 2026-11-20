@@ -1,0 +1,12 @@
+BÚSQUEDA POR AMPLITUD(red, raíz)
+orden ← {raíz}; árbol ← [] // @traza recorrido.inicio
+cola ← [raíz]
+mientras cola no esté vacía:
+    n ← desencolar el primero // @traza amplitud.desencolar
+    para cada tramo t de n:
+        vecino ← el otro extremo de t
+        si vecino ya está en orden: continuar
+        agregar vecino a orden
+        encolar vecino // @traza amplitud.encolar
+        agregar t al árbol
+devolver orden de visita y tamaño(orden) // @traza recorrido.fin

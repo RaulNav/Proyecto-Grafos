@@ -1,0 +1,22 @@
+RUTA DE MENOR PEAJE · BELLMAN-FORD(red, origen, destino)
+costos[origen] ← 0; distancia[origen] ← 0; previo ← {} // @traza ruta.inicio
+si origen ≠ destino:
+    para pasada desde 1 hasta V − 1:
+        anteriores ← cantidad de pasos registrados
+        para cada tramo t:
+            para cada sentido (desde, hasta) de t:
+                si desde no está en costos: continuar
+                candidato ← costos[desde] + peaje_en_centavos(t)
+                metros ← distancia[desde] + metros(t)
+                si (candidato, metros) es menor que (costos[hasta], distancia[hasta]), con ∞ para desconocidos:
+                    costos[hasta] ← candidato // @traza bellman.relajar
+                    previo[hasta] ← t; distancia[hasta] ← metros
+                    registrar la mejora
+        si cantidad de pasos = anteriores: terminar las pasadas // @traza bellman.detener
+si destino no está en costos: devolver «sin ruta» // @traza ruta.inalcanzable
+n ← destino; ruta ← []
+mientras n ≠ origen:
+    t ← previo[n]
+    agregar t al inicio de ruta // @traza ruta.reconstruir
+    n ← el otro extremo de t
+devolver ruta, suma de kilómetros de la ruta y peaje total // @traza ruta.resultado

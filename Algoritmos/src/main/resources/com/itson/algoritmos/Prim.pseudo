@@ -1,0 +1,11 @@
+PRIM(red, raíz)
+incluidos ← {raíz}; árbol ← []; frontera ← cola de prioridad vacía // @traza prim.inicio
+insertar los tramos de raíz en frontera; peso ← 0
+mientras frontera tenga tramos:
+    t ← extraer el tramo de menor peso
+    nuevo ← extremo opuesto al extremo incluido
+    si nuevo ya está en incluidos: descartar t y continuar // @traza prim.descartar
+    incluir nuevo y agregar t al árbol
+    peso ← peso + metros(t) // @traza prim.incorporar
+    insertar los tramos de nuevo que llevan a nodos no incluidos
+devolver el árbol y la suma de sus pesos // @traza arbol.total

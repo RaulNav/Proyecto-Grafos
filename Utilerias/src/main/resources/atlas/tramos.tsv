@@ -1,0 +1,51 @@
+# Distancias entre los puntos INEGI de las localidades por el corredor indicado y sus accesos urbanos.
+# Recorridos consultados en ambos sentidos el 2026-11-19. Datos © OpenStreetMap contributors, ODbL.
+# https://www.openstreetmap.org/copyright
+# Fuente reproducible: https://routing.openstreetmap.de/routed-car/route/v1/driving/{coordenadas}?overview=full&geometries=geojson&steps=true&annotations=distance&continue_straight=false
+# Coordenadas = punto de origen, pasos intermedios de ese sentido y punto de destino separados por punto y coma; para la vuelta invertir los extremos. Un guion indica ausencia de pasos intermedios.
+# Pesos no dirigidos: promedio de los metros de ida y vuelta, redondeado a 100 m. Las curvas del mapa están simplificadas solo para dibujo.
+# Cotejo SICT: Datos Viales 2025, San Luis Potosí. Los kilometrajes entre estaciones tienen extremos distintos de los accesos al centro de las localidades.
+# https://micrs.sct.gob.mx/images/DireccionesGrales/DGST/Datos_Viales_2025/24_DV2025_San_Luis_Potosi.pdf
+# Ramal de Vanegas y origen del ramal El Clarín: https://micrs.sct.gob.mx/images/DireccionesGrales/DGCC/PDF/J_SLP_JUN_2025.pdf
+# Campo de referencia vacío: sin par de cadenamientos comparable en esas fuentes. Tamazunchale–Chapulhuacanito corresponde al índice SICT 28 (MEX 085); OSM rotula su tramo hacia San Felipe Orizatlán como MEX 102.
+# Peaje de automóvil de la MEX 070D en centavos (última columna): Rayón y La Pitahaya, 65 + 192 pesos. Consulta 2026-11-20.
+# https://app.sct.gob.mx/sibuac_internet/ControllerUI?action=cmdDatosOperRepDet&idVia=228
+# origen, destino, claves SICT, metros de ida, metros de vuelta, referencia SICT, pasos de ida, pasos de vuelta.
+slp	lapila	057	20239	20632		-	-
+lapila	reyes	057/037	33189	33547		-	-
+lapila	tierranueva	057	60476	60319		-	-
+reyes	tierranueva	037/057	72313	71948		-	-
+slp	soledad	057	8428	7927		-	-
+soledad	ranchonuevo	057	4993	4650		-	-
+ranchonuevo	villahidalgo	057	39892	39199		-	-
+villahidalgo	matehuala	057	145703	146062		-	-
+matehuala	cedral	062	23159	23296		-	-
+cedral	vanegas	062	28103	28097	28.23 km (índice 1 y ramal a Estación Vanegas, km 18 a 44 más 2.23 km)	-	-
+slp	ahualulco	049/063	39026	39101	41.90 km (índices 22 y 6, 30.90 + 11.00)	-	-
+ahualulco	moctezuma	063	49312	48055	48.00 km (índice 6, km 11.00 a 59.00)	-	-
+moctezuma	venado	063	21592	21280		-	-
+venado	charcas	063	23423	23249		-	-
+charcas	matehuala	063/057	89495	89320	85.89 km (índices 6 y 24, 69.90 + 15.99)	-	-
+villahidalgo	maiz	057/080	177337	178692		-100.448422,22.930791	-100.448422,22.930791
+matehuala	maiz	057/080	196086	196052	189.77 km (índices 24 y 8, 77.77 + 112.00)	-	-
+maiz	naranjo	080	55104	54973	54.00 km (índice 8, km 112 a 166)	-	-
+slp	escalerillas	070/080	14579	13881		-	-
+escalerillas	tepetate	070/080	25146	25000		-	-
+tepetate	arriaga	070/080	19352	19383	20.00 km (índice 23, km 41.90 a 61.90)	-	-
+slp	fernandez	070	130120	130039		-100.44775,22.04910;-100.18945,22.02128	-100.18945,22.02128;-100.44775,22.04910
+fernandez	rioverde	070	6075	6023		-100.011949,21.929668;-99.998927,21.923651	-99.998885,21.923748;-100.011892,21.929801
+rioverde	sanciro	069	37554	37476	36.01 km (índice 10, km 69.42 a 105.43)	-	-
+rioverde	rayon	070	40163	40522	42.26 km (índices 3 y 20, 40.76 + 1.50)	-	-
+rayon	cardenas	070	19512	19807	17.30 km (índices 20 y 48, 1.50 + 15.80)	-	-
+rayon	aguabuena	070	50692	50649	50.34 km (índices 20, 3 y 5, por el km 55.394 de El Clarín)	-99.495224,21.873203;-99.439947,21.8810829;-99.382499,21.892168	-99.382499,21.892168;-99.439947,21.8810829;-99.495224,21.873203
+aguabuena	valles	070	66030	65760	66.62 km (índices 5 y 3, 11.23 + 55.394)	-99.382499,21.892168;-99.3300969,21.9155174;-99.2904492,21.9076159;-99.23496,21.924219	-99.23496,21.924219;-99.2904492,21.9076159;-99.3300969,21.9155174;-99.382499,21.892168
+rayon	valles	070	97758	97446	94.50 km por la libre (índices 20 y 3, 1.50 + 93.00)	-99.495224,21.873203;-99.439947,21.8810829;-99.382499,21.892168;-99.3300969,21.9155174;-99.2904492,21.9076159;-99.23496,21.924219	-99.23496,21.924219;-99.2904492,21.9076159;-99.3300969,21.9155174;-99.382499,21.892168;-99.439947,21.8810829;-99.495224,21.873203
+rayon	valles	070D	85866	84942	80.17 km vía La Pitahaya (índices 33 y 3, 68.58 + 11.59)	-99.623291,21.863597;-99.174618,21.967581	-99.174618,21.967581;-99.623291,21.863597	25700
+valles	tamuin	070	31388	31010	29.60 km (índice 4, km 0 a 29.60)	-	-
+tamuin	ebano	070	49677	49510	49.40 km (índice 4, km 29.60 a 79.00)	-	-
+valles	huichi	085	65324	65310		-	-
+huichi	matlapa	085	24422	24422		-	-
+matlapa	tama	085	16198	16218		-	-
+tama	chapul	085	16540	16531		-	-
+huichi	xilitla	085/120	20327	20037		-	-
+matlapa	xilitla	085/120	31962	31672		-	-

@@ -1,0 +1,12 @@
+BÚSQUEDA POR PROFUNDIDAD(red, raíz)
+orden ← {raíz}; árbol ← [] // @traza recorrido.inicio
+profundizar(raíz, 1)
+devolver orden de visita y tamaño(orden) // @traza recorrido.fin
+
+PROFUNDIZAR(n, profundidad)
+para cada tramo t de n:
+    vecino ← el otro extremo de t
+    si vecino ya está en orden: continuar
+    agregar vecino a orden y t al árbol
+    profundizar(vecino, profundidad + 1) // @traza profundidad.bajar
+al agotar los vecinos, regresar a la llamada anterior
