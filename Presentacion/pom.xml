@@ -8,9 +8,6 @@
     </parent>
     <artifactId>Presentacion</artifactId>
     <packaging>jar</packaging>
-    <properties>
-        <exec.mainClass>pruebas.Rutas_00000252825_00000252411_262738</exec.mainClass>
-    </properties>
     <dependencies>
         <dependency>
             <groupId>com.itson</groupId>

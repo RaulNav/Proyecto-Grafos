@@ -11,21 +11,6 @@
     <dependencies>
         <dependency>
             <groupId>com.itson</groupId>
-            <artifactId>grafosComun</artifactId>
-            <version>${project.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>com.itson</groupId>
-            <artifactId>grafosMatriz</artifactId>
-            <version>${project.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>com.itson</groupId>
-            <artifactId>grafosLista</artifactId>
-            <version>${project.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>com.itson</groupId>
             <artifactId>Utilerias</artifactId>
             <version>${project.version}</version>
         </dependency>
