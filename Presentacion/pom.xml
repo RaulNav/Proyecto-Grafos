@@ -8,6 +8,9 @@
     </parent>
     <artifactId>Presentacion</artifactId>
     <packaging>jar</packaging>
+    <properties>
+        <exec.mainClass>com.itson.presentacion.Presentacion</exec.mainClass>
+    </properties>
     <dependencies>
         <dependency>
             <groupId>com.itson</groupId>
@@ -53,4 +56,33 @@
             </plugin>
         </plugins>
     </build>
+    <profiles>
+        <profile>
+            <id>ejecutar</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.codehaus.mojo</groupId>
+                        <artifactId>exec-maven-plugin</artifactId>
+                        <version>3.6.3</version>
+                        <executions>
+                            <execution>
+                                <id>abrir-atlas</id>
+                                <phase>process-classes</phase>
+                                <goals><goal>exec</goal></goals>
+                                <configuration>
+                                    <executable>${java.home}/bin/java</executable>
+                                    <arguments>
+                                        <argument>-classpath</argument>
+                                        <classpath/>
+                                        <argument>${exec.mainClass}</argument>
+                                    </arguments>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
