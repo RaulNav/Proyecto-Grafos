@@ -15,16 +15,5 @@
         <module>Algoritmos</module>
         <module>Presentacion</module>
     </modules>
-    <profiles>
-        <profile>
-            <id>biblioteca-en-utilerias</id>
-            <activation><file><exists>Utilerias/grafos/pom.xml</exists></file></activation>
-            <modules><module>Utilerias/grafos</module></modules>
-        </profile>
-        <profile>
-            <id>biblioteca-en-entrega</id>
-            <activation><activeByDefault>true</activeByDefault></activation>
-            <modules><module>../grafos_00000252825_00000252411_262738</module></modules>
-        </profile>
-    </profiles>
+   
 </project>
