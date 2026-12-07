@@ -27,6 +27,7 @@ class AlgoritmosGrafoTest {
             assertEquals(OptionalLong.of(2000), resultado.distanciaTotalMetros());
             assertEquals(List.of(ab, bc), resultado.pasos().getLast().visibles());
             assertTrue(resultado.pasos().getFirst().visibles().isEmpty());
+            assertEquals("Ruta mínima · 1 km · 1 tramo", metodo.ejecutar(red, a, b).resumen());
 
             var mismoNodo = metodo.ejecutar(red, a, a);
             assertEquals("Ruta mínima · 0 km · 0 tramos", mismoNodo.resumen());
@@ -35,6 +36,16 @@ class AlgoritmosGrafoTest {
             assertEquals("Sin ruta entre A y E en la red representada.", sinRuta.resumen());
             assertTrue(sinRuta.distanciaTotalMetros().isEmpty());
             assertThrows(IllegalArgumentException.class, () -> metodo.ejecutar(red, a, null));
+        }
+    }
+
+    /** La sustitución del primer paso debe usar la unidad del costo que se minimiza. */
+    @Test
+    void laTrazaInicialDistingueDistanciaYPeaje() {
+        for (var metodo : List.of(new Dijkstra(), new BellmanFord(), new RutaMenorPeaje())) {
+            var inicio = metodo.ejecutar(red, a, c).pasos().getFirst().evaluaciones().getFirst();
+            String unidad = metodo instanceof RutaMenorPeaje ? "centavos" : "m";
+            assertEquals("costos[A] ← 0 " + unidad, inicio.sustitucion(), metodo.nombre());
         }
     }
 
